@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>موقع الرياضة - الرئيسية</title>
+  <style>
+    :root{--accent:#0b74de;--bg:#0f1720;--card:#0b1220;--muted:#aab3c2}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,'Noto Sans Arabic',sans-serif;background:linear-gradient(180deg,#08101b 0%, #071827 100%);color:#e6eef8}
+    header{background:linear-gradient(90deg,rgba(11,116,222,0.12),transparent);backdrop-filter:blur(6px);padding:18px 24px;position:sticky;top:0;z-index:10}
+    .container{max-width:1100px;margin:0 auto}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:12px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:46px;height:46px;border-radius:10px;background:var(--accent);display:flex;align-items:center;justify-content:center;font-weight:700}
+    nav ul{list-style:none;padding:0;margin:0;display:flex;gap:12px}
+    nav a{color:inherit;text-decoration:none;padding:8px 12px;border-radius:8px;font-weight:600}
+    nav a:hover{background:rgba(255,255,255,0.03)}
+    .grid{display:grid;grid-template-columns:1fr 340px;gap:20px;margin-top:22px}
+    .card{background:linear-gradient(180deg,rgba(255,255,255,0.02),rgba(255,255,255,0.01));padding:18px;border-radius:12px;box-shadow:0 6px 18px rgba(2,6,23,0.6)}
+    .hero{display:flex;align-items:center;gap:18px}
+    .hero .left{flex:1}
+    .cta{display:inline-block;background:var(--accent);color:white;padding:10px 16px;border-radius:10px;text-decoration:none;font-weight:700;margin-top:12px}
+    h1,h2{margin:0 0 10px 0}
+    p{color:var(--muted);line-height:1.6}
+    .news-list{display:flex;flex-direction:column;gap:12px}
+    .news-item{display:flex;gap:12px;align-items:center}
+    .thumb{width:84px;height:60px;border-radius:8px;background:linear-gradient(90deg,#08385e,#0b74de);flex-shrink:0}
+    .events li{margin-bottom:8px}
+    .teams{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:12px}
+    .team{padding:10px;border-radius:8px;background:rgba(255,255,255,0.02);text-align:center}
+    footer{margin-top:30px;padding:18px;text-align:center;color:var(--muted)}
+    /* responsive */
+    @media(max-width:900px){.grid{grid-template-columns:1fr}.teams{grid-template-columns:repeat(3,1fr)}nav ul{display:none}}
+    @media(max-width:520px){.teams{grid-template-columns:repeat(2,1fr)}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <div class="logo">ري</div>
+        <div>
+          <div style="font-weight:800">موقع الرياضة</div>
+          <div style="font-size:12px;color:var(--muted)">أخبار، فعاليات، فرق وتحليلات</div>
+        </div>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="#home">الرئيسية</a></li>
+          <li><a href="#news">أخبار</a></li>
+          <li><a href="#teams">فرق</a></li>
+          <li><a href="#events">فعاليات</a></li>
+          <li><a href="#contact">اتصل بنا</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="grid">
+      <section>
+        <div class="card hero" id="home">
+          <div class="left">
+            <h1>أهلاً بك في عالم الرياضة</h1>
+            <p>أحدث الأخبار، تغطيات المباريات، أخبار اللاعبين، وتحليلات فنية مبسطة. تصفح الموقع لتعرف كل جديد عن رياضتك المفضلة.</p>
+            <a class="cta" href="#news">اقرأ الأخبار الآن</a>
+          </div>
+          <div style="width:260px">
+            <div style="background:url('https://via.placeholder.com/260x160') center/cover;border-radius:10px;height:160px"></div>
+            <div style="display:flex;gap:8px;margin-top:10px">
+              <div style="flex:1;background:rgba(255,255,255,0.02);padding:10px;border-radius:8px">ترتيب الدوري</div>
+              <div style="width:72px;background:rgba(255,255,255,0.02);padding:10px;border-radius:8px;text-align:center">مباراة اليوم</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card" id="news" style="margin-top:16px">
+          <h2>أخبار رياضية</h2>
+          <div class="news-list">
+            <article class="news-item">
+              <div class="thumb"></div>
+              <div>
+                <div style="font-weight:700">فوز مثير لِـ فريق العاصمة</div>
+                <div style="font-size:13px;color:var(--muted)">تفاصيل المباراة وسبب الفوز مع أبرز اللاعبين.</div>
+              </div>
+            </article>
+
+            <article class="news-item">
+              <div class="thumb"></div>
+              <div>
+                <div style="font-weight:700">إصابة لاعب الإدارة</div>
+                <div style="font-size:13px;color:var(--muted)">تحديث الطبي وتوقعات العودة.</div>
+              </div>
+            </article>
+
+          </div>
+        </div>
+
+        <div class="card" id="analysis" style="margin-top:16px">
+          <h2>تحليلات فنية</h2>
+          <p>مقالات قصيرة تبسط التكتيك، خطط اللعب، وأداء الفرق مع رسومات توضيحية مبسطة.</p>
+        </div>
+
+        <div class="card" id="gallery" style="margin-top:16px">
+          <h2>معرض الصور</h2>
+          <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px">
+            <div style="height:80px;border-radius:8px;background:url('https://via.placeholder.com/120') center/cover"></div>
+            <div style="height:80px;border-radius:8px;background:url('https://via.placeholder.com/120') center/cover"></div>
+            <div style="height:80px;border-radius:8px;background:url('https://via.placeholder.com/120') center/cover"></div>
+          </div>
+        </div>
+      </section>
+
+      <aside>
+        <div class="card">
+          <h2 id="teams">الفرق البارزة</h2>
+          <div class="teams">
+            <div class="team">نادي العاصمة</div>
+            <div class="team">نادي الشاطئ</div>
+            <div class="team">نادي الجنوب</div>
+            <div class="team">نادي الشمال</div>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:12px">
+          <h2 id="events">الفعاليات القادمة</h2>
+          <ul class="events">
+            <li><strong>كأس الربيع</strong> — 05/11/2025</li>
+            <li><strong>دوري المنطقة</strong> — 18/11/2025</li>
+            <li><strong>بطولة الشباب</strong> — 02/12/2025</li>
+          </ul>
+        </div>
+
+        <div class="card" style="margin-top:12px">
+          <h2>نشرة سريعة</h2>
+          <p>اشترك لتصلك أبرز الأخبار والإشعارات.</p>
+          <form onsubmit="event.preventDefault();alert('تم الاشتراك (نموذج تجريبي)')">
+            <input placeholder="أدخل بريدك الإلكتروني" style="width:100%;padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit"> 
+            <button style="margin-top:8px;width:100%;padding:10px;border-radius:8px;border:0;background:var(--accent);color:white;font-weight:700">اشترك</button>
+          </form>
+        </div>
+
+        <div class="card" id="contact" style="margin-top:12px">
+          <h2>تواصل معنا</h2>
+          <p style="font-size:14px">البريد: info@example.com<br>هاتف: +967 7X XXX XXXX</p>
+        </div>
+      </aside>
+    </div>
+
+    <footer>
+      © 2025 موقع الرياضة — كل الحقوق محفوظة
+    </footer>
+  </main>
+
+  <!-- بسيطة: تنقل سلس -->
+  <script>
+    // تذييل صغير: تمرير سلس عند النقر
+    document.querySelectorAll('a[href^="#"]').forEach(a=>{
+      a.addEventListener('click',e=>{
+        e.preventDefault();
+        const id = a.getAttribute('href').slice(1);
+        const el = document.getElementById(id);
+        if(el) el.scrollIntoView({behavior:'smooth',block:'start'});
+      });
+    });
+  </script>
+</body>
+</html>
